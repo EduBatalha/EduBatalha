@@ -2,15 +2,22 @@
 
 <img width="35%" src="https://i.imgur.com/uWbN56m.gif" align="right">
 
-**Technical Support Engineer (N2) | Fullstack Developer | Data Analyst**
+**Technical Specialist | Technical Support Engineering | Data**
 
-I am a technology specialist with a solid background in Software Development and an **MBA in Big Data & Analytical Intelligence**. Currently, I work as an N2 Technical Support Analyst at **Reclame AQUI**, solving complex technical issues and optimizing platform performance.
+I work at **Ebury** as the technical bridge between customer support and engineering, using **SQL, JQL and Postman** to diagnose complex platform problems. I hold an **MBA in Big Data & Analytical Intelligence**.
 
-### 🚀 What I'm currently focused on:
-- 🛠️ **Level 2 Support & Engineering:** Debugging complex systems and managing **MongoDB & Elasticsearch** infrastructures.
-- 🤖 **AI & Automation:** Building smart workflows with **n8n** and leveraging **AI-driven development** with Cursor.
-- 📊 **Data Science:** Applying Big Data concepts to drive business decisions.
-- 🌍 **Global Communication:** Fully proficient in English (**C2 Level**).
+### 🏗️ Featured project: construction reporting app
+An offline-first PWA for a civil engineering company: site visits on the phone, weekly PDF reports, purchasing, costs and a read-only client portal.
+
+- **Stack:** JavaScript, Firebase (Hosting, Firestore, Storage, Cloud Functions), GitHub Actions
+- **Releases:** automated tests, including security rules on an emulator. Production deploys only after the same commit passes end-to-end tests in staging.
+- Built with AI assistance (Claude Code). The code is private.
+
+### 🚀 What I work with
+- 🛠️ **Support engineering:** troubleshooting, APIs, logs and SQL.
+- 📊 **Data:** Jira Analytics dashboards and operational metrics.
+- 🤖 **Automation and AI:** n8n and AI-assisted development.
+- 🌍 **Languages:** Portuguese (native), English (C2, EF SET).
 
 ---
 
